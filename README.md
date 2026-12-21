@@ -33,7 +33,7 @@ prompt) is shown in the app, and a labelled question set measures how well retri
 
 ## Requirements
 
-- Python 3.10 or newer (developed on 3.13)
+- Python  3.13 (recommended)
 - An OpenAI API key (optional; the offline mode works without one)
 
 ## Setup
@@ -69,9 +69,9 @@ streamlit run ui/app.py          # then open http://localhost:8501
 ## Test and lint
 
 ```bash
-python -m pytest                                  # 123 tests
-python -m pytest --cov=rag_explorer               # with coverage (about 99%)
-ruff check .                                      # style, import order, likely bugs
+python -m pytest                                 
+python -m pytest --cov=rag_explorer              
+ruff check .                                      
 ```
 
 The tests cover every file in `src/rag_explorer/`, including invalid inputs and edge cases.
